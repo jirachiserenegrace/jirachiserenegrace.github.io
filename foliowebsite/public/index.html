@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- 
+    declare the doctype as html at the top. all html must be inside the html declaration.
+    you should define language and country in the first html block.
+    longer comments are easier to read formatted like this!
+-->
+<html lang="en-AU">
+<head>
+    <title>crustacean paradise</title>
+    <link rel="icon" type="image/x-icon" href="langoustine_t.png">
+    <!-- style definition goes inside head declaration! typically a seperate css file is used for styles-->
+    <link rel="stylesheet" href="styles.css">
+    <!-- 
+        meta definitions like description, tags, author etc go here
+        the viewport line is important so the website looks good on mobile!
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="my folio">
+    <meta charset="UTF-8">
+    <!-- i dont know what charset is but apparently its important to define-->
+
+    <!-- the style element here only defines the background image since other elements are defined in the css file-->
+    <!-- th = table header, td = table data-->
+    <style>
+
+        body {
+            background-image: url('langoustine_bg.png');
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: lightcoral;
+        }
+
+        li {
+            float: left;
+        }
+
+            li a {
+                display: block;
+                color: white;
+                text-align: center;
+                padding: 16px;
+                text-decoration: none;
+            }
+
+                li a:hover {
+                    color: white;
+                    background-color: cadetblue;
+                }
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="#art">art</a></li>
+        <li><a href="#sound">sound</a></li>
+        <li><a href="#3d">3d</a></li>
+    </ul>
+    <!-- header image-->
+    <!-- always define width and height of an image or it flickers while loading!-->
+    <img src="langoustine_t.png"
+         alt="A brightly-coloured drawing of a langoustine"
+         style="width:300px;height:300px;margin:auto;">
+    <!-- use alt text for screen readers or slow loading browsers-->
+    <h1>folio</h1>
+
+    <p>this is my sick as fuck folio that i <em>CODED MYSELF</em></p>
+    <!-- emphasis typically bolds the text inside and interacts with screen readers-->
+    <!-- line breaks occur naturally between paragraphs on most browsers-->
+    <p>this is pretty obviously a work in progress please come back later to see it change</p>
+    <br>
+    <h2>WHAT DO I WANT TO ADD TO llangoustine.web.app ???</h2>
+    <p>
+        - bubbles when you click on something <br>
+        - sound effects<br>
+        - cool interactive creatures on the sides<br>
+        - my actual work in the pages lol<br>
+        - animated background<br>
+        - web games on itch playable from the website...????
+    </p>
+    <br>
+    <iframe src="https://dinosaur-game.io/" title="Dinosaur Game"></iframe>
+    <br>
+    <br>
+    <br> <!-- ascii entities have special codes starting with &-->
+    <br><p> &hearts;</p>
+    <br><p> look at these cool ass ascii creatures</p>
+    <br><p> &#128025; &#128051; &#129408; &#129424; &#129425; &#129438; &#128032;</p>
+    <br>
+    <br><!--new and improved yep button-->
+    <button onclick="alert('yep')">yep</button>
+    <br>
+    <br>
+    <br>
+    <!-- 
+        can have a number of different videos that the browser cycles through until it finds one that works
+        video ran into issues uploading to firebase
+    -->
+    <!--
+        <video width="320" height="240" controls>
+        <source src="scavengers.mov" />
+        video did not load :(
+        </video>
+    -->
+    <br>
+    <br>
+    <br>
+    <hr>
+    <!-- hr is a line going across the page-->
+    <br>
+
+    <p><a href="https://llangoustine.web.app/test.html">html testing ground</a></p>
+
+    <address>
+        <!-- address is for contact information-->
+        <p><a href="https://langoustine.itch.io/">my itch</a></p>
+    </address>
+
+</body>
+</html>
+
+<!--
+    misc notes
+    look up html image maps to add images that are clickable in multiple places -
+    should be useful for interactivity
+    
+    
+-->
