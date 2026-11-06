@@ -33,7 +33,7 @@ a:hover {
     color: white;
     background-color: transparent;
     text-decoration: underline;
-    cursor: url(cursor_h.png), auto;
+    cursor: url(resources/cursor_h.png), auto;
 }
 /*links clicked
     can also change the colour of already visited links
