@@ -1,6 +1,6 @@
 body {
     color: #ecf0ff;
-    cursor: url(cursor_d.png), auto;
+    cursor: url(resources/cursor_d.png), auto;
 
 }
 
@@ -52,7 +52,7 @@ li {
 }
 /*when you hover over a button it also changes the cursor*/
 button:hover {
-    cursor: url(cursor_h.png), auto;
+    cursor: url(resources/cursor_h.png), auto;
 }
 
 address{
