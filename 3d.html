@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!--
+    declare the doctype as html at the top. all html must be inside the html declaration.
+    you should define language and country in the first html block.
+    longer comments are easier to read formatted like this!
+-->
+<html lang="en-AU">
+<head>
+    <title>crustacean paradise</title>
+    <link rel="icon" type="image/x-icon" href="resources/mini_logo.png">
+    <!-- style definition goes inside head declaration! typically a seperate css file is used for styles-->
+    <link rel="stylesheet" href="styles.css">
+    <!--
+        meta definitions like description, tags, author etc go here
+        the viewport line is important so the website looks good on mobile!
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="my folio">
+    <meta charset="UTF-8">
+    <!-- i dont know what charset is but apparently its important to define-->
+    <!-- the style element here only defines the background image since other elements are defined in the css file-->
+    <!-- th = table header, td = table data-->
+    <style>
+
+        body {
+            background-image: url('resources/background.png');
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f8bfd5;
+        }
+
+        li {
+            float: initial;
+        }
+
+            li a {
+                display: block;
+                text-align: center;
+                padding: 16px;
+                text-decoration: none;
+            }
+
+                li a:hover {
+                    color: white;
+                    background-color: #ef477f;
+                }
+
+        .header {
+            color: #d11d53;
+        }
+    </style>
+</head>
+<body>
+<h1>there's nothing here yet...</h1>
+</body>
+</html>
