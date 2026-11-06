@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- declare the doctype as html at the top. all html must be inside the html declaration.
+    you should define language and country in the first html block.-->
+<html lang="en-AU">
+
+<head>
+    <title>html testing ground</title>
+    <link rel="icon" type="image/x-icon" href="langoustine_t.png">
+    <!-- style definition goes inside head declaration! typically a seperate css file is used for styles-->
+    <link rel="stylesheet" href="styles.css">
+    <!-- meta definitions like description, tags, author etc go here
+        the viewport line is important so the website looks good on mobile!-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="my folio">
+
+    <style>
+        .block {
+                background-color: darksalmon;
+                color: white;
+                padding: 20px;
+                width: 30%;
+                display: inline-block;
+                margin: auto;
+            }
+        @media screen and (max-width: 1400px) {
+            .block {
+                width: 100%; 
+                /* 
+                    this makes the three blocks go 100% width when the screen is small enough that they stack
+                    so on small windows, the blocks still look good!
+                */
+            }
+        }
+            table, th, td {
+                border: 1px solid white;
+                border-collapse: collapse;
+            }
+
+            th, td {
+                background-color: lightcoral;
+                padding: 15px;
+            }
+    </style>
+</head>
+<body>
+<table style="width:100%">
+    <tr>
+        <th>title</th>
+        <th>title 2</th>
+    </tr>
+    <tr>
+        <td>row 2</td>
+        <td>row 2 part 2</td>
+    </tr>
+    <caption>my fuckass table</caption>
+</table>
+
+<!-- 
+    div = divided section of a document that can have
+    seperately defined styles
+-->
+<!-- 
+    classes are defined in style like .class and can be called in divs
+    so you dont have to define style every time
+ -->
+
+<div class="block">
+    <p>adding a bunch of text to see how scrolling looks</p>
+</div>
+<div class="block" ; style="background-color:cadetblue">
+    <p>adding a bunch of text to see how scrolling looks</p>
+</div>
+<!-- you can override class styles in the div's parameters :)-->
+<div class="block" ; style="background-color:lightcoral">
+    <p>adding a bunch of text to see how scrolling looks</p>
+</div>
+
+    <p><a href="https://llangoustine.web.app/">go back...</a></p>
+    </body>
+</html>
