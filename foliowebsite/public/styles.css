@@ -24,22 +24,22 @@ hr {
 }
 /*links default*/
 a:link {
-    color: white;
+    color: #d11d53;
     background-color: transparent;
     text-decoration: none;
 }
 /*links hover*/
 a:hover {
-    color: lightcoral;
+    color: white;
     background-color: transparent;
     text-decoration: underline;
     cursor: url(cursor_h.png), auto;
 }
 /*links clicked
-    can also change the solor of already visited links
+    can also change the colour of already visited links
 */
 a:active {
-    color: cadetblue;
+    color: #f16a98;
     background-color: transparent;
     text-decoration: underline;
 }
