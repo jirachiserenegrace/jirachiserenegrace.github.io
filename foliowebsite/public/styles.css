@@ -1,7 +1,7 @@
 body {
     color: #ecf0ff;
     cursor: url(resources/cursor_d.png), auto;
-
+    background: rgb(248, 192, 212, 30);
 }
 
 h1 {
