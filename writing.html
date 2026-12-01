@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!--
+    declare the doctype as html at the top. all html must be inside the html declaration.
+    you should define language and country in the first html block.
+    longer comments are easier to read formatted like this!
+-->
+<html lang="en-AU">
+<head>
+    <title>crustacean paradise</title>
+    <link rel="icon" type="image/x-icon" href="resources/mini_logo.png">
+    <!-- style definition goes inside head declaration! typically a seperate css file is used for styles-->
+    <link rel="stylesheet" href="styles.css">
+    <!--
+        meta definitions like description, tags, author etc go here
+        the viewport line is important so the website looks good on mobile!
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="my folio">
+    <meta charset="UTF-8">
+    <!-- i dont know what charset is but apparently its important to define-->
+    <!-- the style element here only defines the background image since other elements are defined in the css file-->
+    <!-- th = table header, td = table data-->
+    <style>
+
+        body {
+            background-image: url('resources/background.png');
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f8bfd5;
+        }
+
+        li {
+            float: initial;
+        }
+
+            li a {
+                display: block;
+                text-align: center;
+                padding: 16px;
+                text-decoration: none;
+            }
+
+                li a:hover {
+                    color: white;
+                    background-color: #ef477f;
+                }
+
+        .header {
+            color: #d11d53;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <ul>
+            <li><a href="3d">3d</a></li>
+            <li><a href="games">games</a></li>
+            <li><a href="writing">writing</a></li>
+            <li><a href="misc">other work</a></li>
+            <li><a href="blog">blog</a></li>
+        </ul>
+    </div>
+    <br />
+    <button class="accordion">rooted to the ground</button>
+    <div class="panel">
+        <p>
+            There are roots in my house.<br />
+            How come? It doesn’t really matter, does it?<br />
+            Is there a tree outside, then? I don’t know. There’s some kind of shadow outside the kitchen window, but my eyes blur and tear up when I look out, so I can’t see it properly. <br />
+            Why? I don’t know, it’s just how it is. Maybe all this time inside has turned me into a vampire. The roots – yes, the roots, right. They’re digging through my walls like some kind of subterranean beast, undulating oddly and knocking my dishes off the shelves. Yeah, that’s what the glass is doing there. <br />
+            Clean it up? God, what a pain. How much energy do you think I have? No, no, it’s fine. I just only walk on one side of the counter now. <br />
+            The creaking? Yeah, I think it’s the roots again. Kinda crazy how fast they grow, right? I need to start some eco-friendly wood company or something. Another one through the wall – at this rate I’m not going to be able to get to my bedroom. It’s not like it really matters – the couch is pretty comfy. <br />
+            They’re winding around me – what, call for help? It’s kind of comfortable, though. Like some natural seatbelt. What do I have to get up for, anyway? <br />
+            No – come on, I’m fine. Can’t you just be happy for me as I am?<br />
+            I’ll call you back.
+        </p>
+    </div>
+</body>
+</html>
