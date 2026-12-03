@@ -44,7 +44,13 @@ a:active {
     background-color: transparent;
     text-decoration: underline;
 }
-table, tr, th, td{
+
+a:visited {
+    color: #d10f52;
+    background-color: transparent;
+    text-decoration: none;
+}
+    table, tr, th, td{
     font-family:"DM Sans";
 }
 
