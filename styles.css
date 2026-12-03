@@ -17,7 +17,7 @@ h2 {
 
 p {
     text-align: center;
-    font-family: 'Piazzolla';
+    font-family: 'DM Sans';
 }
 
 hr {
@@ -45,11 +45,11 @@ a:active {
     text-decoration: underline;
 }
 table, tr, th, td{
-    font-family:"Cascadia Mono";
+    font-family:"DM Sans";
 }
 
 li {
-    font-family:"Cascadia Mono"
+    font-family:"Piazzolla"
 }
 /*when you hover over a button it also changes the cursor*/
 button:hover {
@@ -64,5 +64,12 @@ address{
     font-family: "Piazzolla", serif;
     font-optical-sizing: auto;
     font-weight: 150;
+    font-style: normal;
+}
+
+.dm-sans-body {
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
     font-style: normal;
 }
