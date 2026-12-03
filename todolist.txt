@@ -1,0 +1,18 @@
+make video of:
+- cadmean protocol
+- zaun diorama (y2s1gdsa2)
+
+make word docsc pure text
+
+add to website
+- wb walkthrough
+- electric sheep walkthrough
+- armadillo simulator vid
+- scavengers vid
+
+turnaround render
+- zaun assets
+- chest
+- electric sheep
+
+new cursor pngs
