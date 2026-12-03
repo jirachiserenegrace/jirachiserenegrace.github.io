@@ -25,13 +25,13 @@ hr {
 }
 /*links default*/
 a:link {
-    color: white;
+    color: #fec1d6;
     background-color: transparent;
     text-decoration: none;
 }
 /*links hover*/
 a:hover {
-    color: lightcoral;
+    color: white;
     background-color: transparent;
     text-decoration: underline;
     cursor: url(resources/cursor_h.png), auto;
@@ -40,7 +40,7 @@ a:hover {
     can also change the solor of already visited links
 */
 a:active {
-    color: cadetblue;
+    color: #fec1d6;
     background-color: transparent;
     text-decoration: underline;
 }
