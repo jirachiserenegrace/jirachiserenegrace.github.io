@@ -1,7 +1,7 @@
 body {
     background-color: #026c87;
     color: #ecf0ff;
-    cursor: url(cursor_d.png), auto;
+    cursor: url(resources/cursor_d.png), auto;
 
 }
 
@@ -34,7 +34,7 @@ a:hover {
     color: lightcoral;
     background-color: transparent;
     text-decoration: underline;
-    cursor: url(cursor_h.png), auto;
+    cursor: url(resources/cursor_h.png), auto;
 }
 /*links clicked
     can also change the solor of already visited links
