@@ -2,8 +2,6 @@ make video of:
 - cadmean protocol
 - zaun diorama (y2s1gdsa2)
 
-make word docsc pure text
-
 add to website
 - wb walkthrough
 - electric sheep walkthrough
@@ -16,3 +14,7 @@ turnaround render
 - electric sheep
 
 new cursor pngs
+format writing, 2d
+
+finish nadya world and add both that and nadya curl to site
+figure out how to add a blur to images before click to censor singer
