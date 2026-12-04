@@ -62,13 +62,25 @@ button:hover {
     cursor: url(resources/cursor_h.png), auto;
 }
 
-address{
+address {
+    background-color: #fec0d6;
     color:lightcoral;
 }
+
+.header {
+    position:fixed;
+    z-index:1;
+    top:0;
+}
+
 /*header has a different colour when active*/
 .header a.active {
     background-color: #d10f52;
     color: white;
+    border-bottom: 3px solid #d10f52;
+}
+.header a:hover {
+    border-bottom: 3px solid #d10f52;
 }
 
 .contact {
