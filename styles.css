@@ -65,6 +65,11 @@ button:hover {
 address{
     color:lightcoral;
 }
+/*header has a different colour when active*/
+.header a.active {
+    background-color: #d10f52;
+    color: white;
+}
 
 .piazzolla-header {
     font-family: "Piazzolla", serif;
