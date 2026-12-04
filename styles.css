@@ -76,6 +76,7 @@ address {
     z-index: 1;
     top: 0;
     background-color: #fec0d6;
+    border-radius:10px;
 }
 
 /*header has a different colour when active*/
@@ -104,4 +105,68 @@ address {
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
+}
+
+/*carousel styling*/
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    position:relative;
+}
+
+.carousel{
+    display:none;
+}
+
+.cursor {
+    cursor: url(resources/cursor_h.png), auto;
+}
+
+.prev, .next {
+    cursor: url(resources/cursor_h.png), auto;
+    position: absolute;
+    top: 40%;
+    width: auto;
+    padding: 16px;
+    margin-top: -50px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.next{
+    right:0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+    background-color: #d10f52;
+}
+
+.caption-container{
+    text-align:center;
+}
+
+.row:after{
+    content:"";
+    display:table;
+    clear:both;
+}
+
+.column {
+    float:left;
+    width:16.66%;
+}
+
+.demo{
+    opacity:0.6;
+}
+
+.active,.demo:hover{
+    opacity:1;
 }
