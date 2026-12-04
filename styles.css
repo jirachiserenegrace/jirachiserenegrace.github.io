@@ -1,7 +1,8 @@
 body {
-    background-color: #fec0d6;
+    background-color: #026c87;
     color: #ecf0ff;
     cursor: url(resources/cursor_d.png), auto;
+
 }
 
 h1 {
@@ -75,13 +76,6 @@ address {
     z-index: 1;
     top: 0;
     background-color: #fec0d6;
-    width: 100%;
-    overflow:auto;
-}
-
-.header a {
-    padding: 14px 16px;
-    display: block;
 }
 
 /*header has a different colour when active*/
@@ -95,7 +89,7 @@ address {
 }
 
 .contact {
-    color: #fec0d6;
+    background-color: #fec0d6;
 }
 
 .piazzolla-header {
@@ -110,14 +104,4 @@ address {
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
-}
-
-/*different layout for small screens*/
-@media screen and (max-width: 500px) {
-    .header a {
-        float: none;
-        display: block;
-        width: 100%;
-        text-align: left;
-    }
 }
