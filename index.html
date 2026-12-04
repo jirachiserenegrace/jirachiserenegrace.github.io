@@ -1,3 +1,5 @@
+<!--thanks for snooping around in my code :3-->
+
 <!DOCTYPE html>
 <!-- 
     declare the doctype as html at the top. all html must be inside the html declaration.
@@ -18,11 +20,12 @@
     <meta name="description" content="my folio">
     <meta charset="UTF-8">
     <!-- i dont know what charset is but apparently its important to define-->
-
     <!-- this section is to import google api fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Piazzolla:ital,opsz,wght@0,8..30,100..900;1,8..30,100..900&display=swap" rel="stylesheet">
+    <!--import icon menu for hamburger-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
     <style>
 
@@ -65,15 +68,16 @@
 </head>
 <body>
     <div class="header">
-        <ul>
-            <li><a href="">home</a></li>
-            <li><a href="games">games</a></li>
-            <li><a href="2d">2d</a></li>
-            <li><a href="3d">3d</a></li>
-            <li><a href="writing">writing</a></li>
-            <li><a href="misc">other work</a></li>
-            <!--<li><a href="blog">blog</a></li>-->
-        </ul>
+            <a href="">home</a>
+            <a href="games">games</a>
+            <a href="2d">2d</a>
+            <a href="3d">3d</a>
+            <a href="writing">writing</a>
+            <a href="misc">other work</a>
+        <a href="javascript:void(0);" class="icon" onclick="headerToggle()">
+            <i class="fa fa-bars">
+        </a>
+            <!--<a href="blog">blog</a>-->
     </div>
     <br />
     <!-- header image-->
