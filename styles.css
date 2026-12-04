@@ -71,6 +71,10 @@ address{
     color: white;
 }
 
+.contact {
+    background-color: #fec0d6;
+}
+
 .piazzolla-header {
     font-family: "Piazzolla", serif;
     font-optical-sizing: auto;
