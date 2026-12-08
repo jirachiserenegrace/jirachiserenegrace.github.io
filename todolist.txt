@@ -1,20 +1,11 @@
-make video of:
-- cadmean protocol
-- zaun diorama (y2s1gdsa2)
+left for proposal:
+- concept art for 2 more characters (Priya + ???)
+- format gameplay and concept art pages
 
-add to website
-- wb walkthrough
-- electric sheep walkthrough
-- armadillo simulator vid
-- scavengers vid
+left for portfolio:
+- add turnaround renders
+- finish + add Nadya world
+- censor singer
+- new cursor pngs
 
-turnaround render
-- zaun assets
-- chest
-- electric sheep
-
-new cursor pngs
-format writing, 2d
-
-finish nadya world and add both that and nadya curl to site
-figure out how to add a blur to images before click to censor singer
+- additional formatting if there's time

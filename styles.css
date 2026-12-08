@@ -105,3 +105,11 @@ address {
     font-weight: 500;
     font-style: normal;
 }
+
+.censor{
+    filter:blur(5px);
+}
+
+.censor:hover{
+    filter:none;
+}
