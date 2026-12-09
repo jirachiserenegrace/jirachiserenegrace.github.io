@@ -3,7 +3,8 @@ left for proposal:
 - format gameplay and concept art pages
 
 left for portfolio:
-- add turnaround renders
 - add more spaces between writing
+- add home option to other pages
+- SPELL CHECK
 
 - additional formatting if there's time
