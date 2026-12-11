@@ -8,6 +8,7 @@ body {
 h1 {
     text-align: center;
     font-family: 'Piazzolla';
+    padding: 0px 50px 0px 50px;
 }
 
 h2 {
@@ -18,6 +19,7 @@ h2 {
 p {
     text-align: center;
     font-family: 'DM Sans';
+    padding:0px 50px 0px 50px;
 }
 
 hr {
@@ -26,7 +28,7 @@ hr {
 /*links default*/
 a:link {
     color: #d10f52;
-    background-color: transparent;
+    background-color: #fec0d6;
     text-decoration: none;
 }
 /*links hover*/
@@ -56,6 +58,16 @@ a:visited {
 
 li {
     font-family:"Piazzolla"
+}
+
+button {
+    background-color: #026c87;
+    display: block;
+    text-align: center;
+    border: none;
+    color: #ecf0ff;
+    font-size:16px;
+    border-radius:12px;
 }
 /*when you hover over a button it also changes the cursor*/
 button:hover {
@@ -112,4 +124,8 @@ address {
 
 .censor:hover{
     filter:none;
+}
+
+.pagebreak{
+    display:block;
 }
